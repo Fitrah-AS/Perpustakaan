@@ -1,0 +1,5 @@
+{
+  "name": "Perpustakaan Fitrah",
+  "description": "Aplikasi Manajemen Perpustakaan Digital berbasis SB Admin 2 (migrasi dari PHP ke Node.js Express + EJS).",
+  "requestFramePermissions": []
+}
